@@ -1,0 +1,8 @@
+{
+  "name": "READORA – Smart University Library System",
+  "description": "India-focused smart university library management system with separate administrator, faculty and student portals, standard password login, library operations and ORA assistant.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
